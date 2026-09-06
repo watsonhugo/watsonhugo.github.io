@@ -4,9 +4,9 @@
     {{ partial "docs/title" . }}
   </h1>
   {{ partial "docs/post-meta" . }}
-  {{- with .Params.cover }}{{- with .image }}
+  {{- with .Params.cover }}{{- with $.Resources.GetMatch .image }}
   <div class="book-post-cover">
-    <img src="{{ . }}" alt="{{ $.Params.cover.alt | default "" }}" />
+    <img src="{{ .RelPermalink }}" alt="{{ $.Params.cover.alt | default "" }}" />
   </div>
   {{- end }}{{- end }}
   <div class="book-post-content markdown-inner">

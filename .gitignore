@@ -4,3 +4,9 @@ resources/
 .playwright-mcp/
 *.png
 *.jpg
+
+# But DO track images that are part of site content/assets (post bundles, static)
+!content/**/*.png
+!content/**/*.jpg
+!static/**/*.png
+!static/**/*.jpg

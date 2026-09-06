@@ -4,7 +4,7 @@ date: 2019-11-03T17:28:54+08:00
 lastmod: 2019-11-03T17:53:04+08:00
 tags: ["bookstore"]
 cover:
-  image: "https://i.imgur.com/sE9hr2n.jpg"
+  image: "cover.jpg"
   alt: "Jifeng's memoir"
 summary: "An official directive has yet put another cultural recollection spot in jeopardy — a look at the decline of independent bookstores in Shanghai."
 ---

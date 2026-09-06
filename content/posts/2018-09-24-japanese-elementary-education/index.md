@@ -4,7 +4,7 @@ date: 2018-09-24T21:53:26+08:00
 lastmod: 2019-10-06T18:48:18+08:00
 tags: ["日本", "教育"]
 cover:
-  image: "https://i.imgur.com/cEPJCVz.jpg"
+  image: "cover.jpg"
   alt: "《日本國立小學365天》"
 summary: "日本孩子從小接受的是怎樣的教育？這種教育制度的淵源為何？最近有兩本書可一探究竟。"
 ---
