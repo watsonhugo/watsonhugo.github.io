@@ -17,6 +17,28 @@ theme = 'hugo-book'
 [outputs]
   home = ['HTML', 'RSS']
 
+# Top navigation for the professional shell (home, projects, writing, about)
+[[menu.main]]
+  name = 'Projects'
+  url = '/projects/'
+  weight = 10
+[[menu.main]]
+  name = 'Writing'
+  url = '/writing/'
+  weight = 20
+[[menu.main]]
+  name = 'Skills'
+  url = '/skills/'
+  weight = 30
+[[menu.main]]
+  name = 'Blog'
+  url = '/posts/'
+  weight = 40
+[[menu.main]]
+  name = 'About'
+  url = '/about/'
+  weight = 50
+
 [markup]
   [markup.highlight]
     style = 'monokai'

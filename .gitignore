@@ -14,6 +14,10 @@ resources/
 # Track downloadable sample docs bundled with writing samples / projects
 !content/**/*.pdf
 
+# Track SVG illustrations/assets under content and static
+!content/**/*.svg
+!static/**/*.svg
+
 # Local-only material: private (unpublished) old-blog posts, WXR export, migration notes
 _private/
 WordPress.*.xml
