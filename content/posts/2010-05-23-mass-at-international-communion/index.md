@@ -5,15 +5,9 @@ lastmod: 2010-05-23T12:56:40+08:00
 tags: ["Essays"]
 summary: "The sensational “Ten Jumps” of Foxconn employee has become a bustling motif after people’s dinner these days. The reason"
 aliases: ["/2010/05/23/the-mass-at-international-communion-i/"]
-cover:
-  image: "img-1.jpg"
-  alt: "The Mass at International Communion (I)"
-hideCover: true
 draft: true
 ---
 The sensational “Ten Jumps” of Foxconn employee has become a bustling motif after people’s dinner these days. The reason of a simple suicide case may be ascribed to emotional vacillation. However, the consecutive events of such kind can not just be subsumed glibly to the first category, but, as a matter of fact, a malaise towards the whole society caused by class polarization.
-
-![The Mass at International Communion (I)](img-1.jpg)
 
 Unlike those nonchalant dignitaries, the status of an ordinary Chinese currently, especially those called “nongminggong” by citizens, usually with a derisive tone, is equal to helplessness as well as inferiority when confronted with an autocratic and unwieldy leviathan. Working thirteen hours a day in sordid conditions, most of them are suffering from not only physical devastation, but also mental torture. In my opinion, it is the diligent and docile disposition of most Chinese people that buffers the grievance from the low-rank under the taut ambiance. We can hardly imagine what the situation would be like if a same case is transplanted in other country.
 
