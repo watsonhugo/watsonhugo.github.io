@@ -5,7 +5,6 @@ lastmod: 2011-11-10T23:56:09+08:00
 tags: ["Essays"]
 summary: "Winter is imminent, for summer time suddenly ended last week. My mood these days is just as sombre as the weather. The s"
 aliases: ["/2011/11/10/cursive-note-on-a-rainy-day/"]
-draft: true
 ---
 
 Winter is imminent, for summer time suddenly ended last week. My mood these days is just as sombre as the weather. The sky is despondently dim, even at noon. All surroundings are hemmed in the depression of drizzles here and there; humidity and chill constitute the common motif of this brooding season. The boundary between day and night is then blurred. Darkness seems to engulf everything very early.

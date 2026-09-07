@@ -8,7 +8,6 @@ aliases: ["/2011/09/29/wandering-between-pillars/"]
 cover:
   image: "img-1.jpg"
   alt: "Wandering between Pillars"
-draft: true
 ---
 
 I had a mixed feeling two days ago when finding one year had passed away since I came to England. As my house mates were about to leave, they reminded me of some tourist attractions in Exeter that I had no opportunity to pay a single visit in the past year. The unwitting lapse of time galvanized me into action.

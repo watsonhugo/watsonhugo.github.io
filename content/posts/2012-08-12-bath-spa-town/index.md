@@ -8,7 +8,6 @@ aliases: ["/2012/08/12/%e6%ba%ab%e6%b3%89%e9%8e%ae%e5%b7%b4%e6%96%af/"]
 cover:
   image: "img-1.jpg"
   alt: "溫泉鎮巴斯"
-draft: true
 ---
 
 巴斯（Bath）是索姆塞特郡（Somerset）東北面的一座城市，距離埃克賽特不到兩個小時的火車，幾個禮拜前趁天氣大好我抽空去了一趟。

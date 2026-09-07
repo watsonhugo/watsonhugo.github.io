@@ -8,7 +8,6 @@ aliases: ["/2010/04/05/a-story-of-the-boy-with-round-framed-glasses/"]
 cover:
   image: "img-1.jpg"
   alt: "A Story of the Boy with Round-framed Glasses"
-draft: true
 ---
 
 

@@ -5,7 +5,6 @@ lastmod: 2010-05-23T12:56:40+08:00
 tags: ["Essays"]
 summary: "The sensational “Ten Jumps” of Foxconn employee has become a bustling motif after people’s dinner these days. The reason"
 aliases: ["/2010/05/23/the-mass-at-international-communion-i/"]
-draft: true
 ---
 The sensational “Ten Jumps” of Foxconn employee has become a bustling motif after people’s dinner these days. The reason of a simple suicide case may be ascribed to emotional vacillation. However, the consecutive events of such kind can not just be subsumed glibly to the first category, but, as a matter of fact, a malaise towards the whole society caused by class polarization.
 

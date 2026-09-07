@@ -9,7 +9,6 @@ cover:
   image: "img-1.jpg"
   alt: "Life and Death in Shanghai ----上海生與死"
 hideCover: true
-draft: true
 ---
 One score and two dozen years ago, communist China was stuck in a calamity involving almost everybody from the citizens who had even menial jobs to party dignities. These decades, including the disastrous political movements one after another since 1949, has constituted the whole figure of the miserable childhood in most middle-aged peoples’ memories. Up to this day and age, although a multitude of fictions, stories and poems accusing this absurdity have seen their light of day, never a book can be more vivid in reminiscing a personal experience with first-person description than the autobiography of an elegant and dignified lady, Nien Cheng.
 

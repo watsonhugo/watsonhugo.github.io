@@ -8,7 +8,6 @@ aliases: ["/2011/07/03/%e9%9b%bb%e5%ad%90%e9%96%b1%e8%ae%80%e5%99%a8/"]
 cover:
   image: "img-1.jpg"
   alt: "電子閱讀器"
-draft: true
 ---
 
 

@@ -8,7 +8,6 @@ aliases: ["/2010/03/27/%e5%ad%97%e9%ab%94%e3%80%81%e8%a3%9d%e5%b9%80%e5%8f%8a%e5
 cover:
   image: "img-1.jpg"
   alt: "字體、裝幀及其它"
-draft: true
 ---
 
 
