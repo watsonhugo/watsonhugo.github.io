@@ -11,13 +11,11 @@
         {{- .Summary | truncate 256 -}}
       </div>
     </div>
-    {{- if .Params.cover -}}
-      {{- with .Params.cover.image -}}
+    {{- $post := . }}{{- with .Params.cover }}{{- with $post.Resources.GetMatch .image }}
     <div class="book-post-thumbnail">
-      <img src="{{ . }}" alt="{{ $.Params.cover.alt | default "" }}" />
+      <img src="{{ .RelPermalink }}" alt="{{ $post.Params.cover.alt | default "" }}" />
     </div>
-      {{- end -}}
-    {{- end -}}
+    {{- end }}{{- end -}}
   </div>
 </article>
 {{ end }}

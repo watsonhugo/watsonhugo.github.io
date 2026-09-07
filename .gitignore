@@ -10,3 +10,19 @@ resources/
 !content/**/*.jpg
 !static/**/*.png
 !static/**/*.jpg
+
+# Track downloadable sample docs bundled with writing samples / projects
+!content/**/*.pdf
+
+# Local-only material: private (unpublished) old-blog posts, WXR export, migration notes
+_private/
+WordPress.*.xml
+MIGRATION-REVIEW.md
+
+# Local-only career/brand strategy (public repo — keep job-hunt info off GitHub)
+tianchen-brand-session-memory.md
+BRAND-HUB-PLAN.md
+career-data/
+
+# Editor cruft
+.obsidian/
