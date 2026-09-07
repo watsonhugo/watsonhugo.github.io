@@ -2,7 +2,7 @@
 title: "Rise and Fall of Shanghai’s Bookstore"
 date: 2019-11-03T17:28:54+08:00
 lastmod: 2019-11-03T17:53:04+08:00
-tags: ["bookstore"]
+tags: ["Reading"]
 cover:
   image: "cover.jpg"
   alt: "Jifeng's memoir"

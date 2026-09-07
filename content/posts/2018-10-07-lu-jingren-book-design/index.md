@@ -2,7 +2,7 @@
 title: "呂敬人書籍設計40年"
 date: 2018-10-07T12:09:36+08:00
 lastmod: 2018-10-07T12:58:10+08:00
-tags: ["字體排印"]
+tags: ["Typography"]
 cover:
   image: "cover.jpg"
   alt: "呂敬人書籍設計40年特展"

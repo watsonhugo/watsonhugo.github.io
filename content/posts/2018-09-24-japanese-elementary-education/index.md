@@ -2,7 +2,7 @@
 title: "日本的小學教育"
 date: 2018-09-24T21:53:26+08:00
 lastmod: 2019-10-06T18:48:18+08:00
-tags: ["日本", "教育"]
+tags: ["Reading"]
 cover:
   image: "cover.jpg"
   alt: "《日本國立小學365天》"
