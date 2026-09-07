@@ -1,0 +1,13 @@
+{{/* "On this page" table of contents for pro detail pages.
+     Uses .Fragments with explicit levels (H2–H3) so global TOC config
+     (and the blog) stays untouched. Renders only with >1 heading. */}}
+{{- $frags := .Fragments -}}
+{{- if and $frags (gt (len $frags.Headings) 0) -}}
+  {{- $toc := $frags.ToHTML 2 3 false -}}
+  {{- if findRE `<li` $toc -}}
+<aside class="pro-toc" aria-label="On this page">
+  <p class="pro-toc-title">On this page</p>
+  {{ $toc }}
+</aside>
+  {{- end -}}
+{{- end -}}

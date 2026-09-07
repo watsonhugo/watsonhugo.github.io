@@ -1,0 +1,41 @@
+{{/* Skills & Tools — dedicated page, professional shell. */}}
+{{ define "menu-container" }}{{ end }}
+{{ define "toc-container" }}{{ end }}
+{{ define "header" }}{{ end }}
+{{ define "footer" }}{{ end }}
+
+{{ define "main" }}
+{{ partial "pro/nav" . }}
+<div class="pro">
+  <header class="pro-page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="pro-intro">{{ . }}</div>{{ end }}
+  </header>
+
+  <section class="pro-skills-block">
+    <h2>Skills</h2>
+    <div class="pro-grid">
+      {{ range hugo.Data.skills }}
+      <div class="pro-cat">
+        <h4>{{ .category }}</h4>
+        <div class="chips">{{ range .items }}<span class="chip">{{ . }}</span>{{ end }}</div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="pro-skills-block">
+    <h2>Tools &amp; Tech Stack</h2>
+    <div class="pro-grid">
+      {{ range hugo.Data.tools }}
+      <div class="pro-cat">
+        <h4>{{ .category }}</h4>
+        <div class="chips">{{ range .items }}<span class="chip">{{ . }}</span>{{ end }}</div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ partial "pro/footer" . }}
+</div>
+{{ end }}

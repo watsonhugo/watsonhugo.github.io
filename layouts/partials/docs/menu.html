@@ -4,23 +4,6 @@
 
 <ul class="book-sidebar-section">
   <li class="book-section-flat">
-    <span>Posts</span>
-    <ul>
-      {{ $bookSection := default "docs" .Site.Params.BookSection }}
-      {{ with .Site.GetPage $bookSection }}
-        {{ range (where .Pages "Params.bookHidden" "ne" true) }}
-          {{ if .IsPage }}
-          <li>
-            <a href="{{ .RelPermalink }}" {{ if eq $.Page .}}class="active"{{ end }}>
-              {{ partial "docs/title" . }}
-            </a>
-          </li>
-          {{ end }}
-        {{ end }}
-      {{ end }}
-    </ul>
-  </li>
-  <li class="book-section-flat">
     <span>Tags</span>
     <ul>
       {{ range .Site.Taxonomies.tags }}
@@ -31,9 +14,10 @@
     </ul>
   </li>
   <li class="book-section-flat">
-    <span>About</span>
+    <span>Site</span>
     <ul>
-      <li><a href="/about/" {{ if eq .RelPermalink "/about/" }}class="active"{{ end }}>About Me</a></li>
+      <li><a href="/">← Portfolio home</a></li>
+      <li><a href="/about/" {{ if eq .RelPermalink "/about/" }}class="active"{{ end }}>About</a></li>
     </ul>
   </li>
 </ul>

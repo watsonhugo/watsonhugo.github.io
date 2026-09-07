@@ -1,23 +1,100 @@
+{{/* Professional hub home — custom single-scroll landing (bypasses book chrome).
+     Sections alternate: full-bleed tinted bands wrap a centered .pro inner wrapper. */}}
+{{ define "menu-container" }}{{ end }}
+{{ define "toc-container" }}{{ end }}
+{{ define "header" }}{{ end }}
+{{ define "footer" }}{{ end }}
+
 {{ define "main" }}
-{{ $posts := where .Site.RegularPages "Section" "posts" }}
-{{ range sort $posts "Date" "desc" }}
-<article class="book-post markdown">
-  <h2>
-    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-  </h2>
-  <div class="book-post-container flex gap">
-    <div>
-      {{ partial "docs/post-meta" . }}
-      <div class="book-post-content markdown-inner">
-        {{- .Summary | truncate 256 -}}
+{{ partial "pro/nav" . }}
+
+{{/* ---- Hero (plain) ---- */}}
+<header class="pro-hero-band">
+  <div class="pro">
+    <div class="pro-hero pro-split">
+      <div class="pro-split-text">
+        <h1>Make the complicated feel clear.</h1>
+        <p class="greeting">Hi, I'm Tianchen!</p>
+        <p class="lead">I design information that helps people get real value from complex software. For over a decade in technical communication, I've built content models and documentation for products where the hard part is making the complicated feel clear. I work as a user advocate—listening for where people struggle and what they're actually trying to do, then turning that into enablement that drives adoption. My approach is curious and visually literate, shaped by a long habit of reading, history, and typography.</p>
+        <div class="pro-hero-links">
+          <a href="https://linkedin.com/in/zhuangtc" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/watsonhugo" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
       </div>
+      <div class="pro-split-art">{{ partial "pro/illustration" (dict "name" "hero") }}</div>
     </div>
-    {{- $post := . }}{{- with .Params.cover }}{{- with $post.Resources.GetMatch .image }}
-    <div class="book-post-thumbnail">
-      <img src="{{ .RelPermalink }}" alt="{{ $post.Params.cover.alt | default "" }}" />
-    </div>
-    {{- end }}{{- end -}}
   </div>
-</article>
+</header>
+
+{{/* ---- Selected Projects (tinted band) — explicit curated three ---- */}}
+{{ with .Site.GetPage "/projects" }}
+<section class="pro-band pro-band-tint">
+  <div class="pro">
+    <div class="pro-section pro-split">
+      <div class="pro-split-text">
+        <h2>Selected Projects</h2>
+        <div class="pro-projects">
+          {{ $slugs := slice "/projects/claude-code-manager" "/projects/unified-api-cross-reference" "/projects/illumina-china-localization" }}
+          {{ range $slugs }}
+          {{ with $.Site.GetPage . }}
+          <article class="pro-card">
+            {{ with .Params.discipline }}<span class="kind">{{ . }}</span>{{ end }}
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <p>{{ .Params.summary | truncate 180 }}</p>
+          </article>
+          {{ end }}
+          {{ end }}
+        </div>
+        <p class="pro-more"><a href="{{ .RelPermalink }}">All projects →</a></p>
+      </div>
+      <div class="pro-split-art">{{ partial "pro/illustration" (dict "name" "projects") }}</div>
+    </div>
+  </div>
+</section>
 {{ end }}
+
+{{/* ---- Skills & Tools summary (plain) ---- */}}
+{{ with .Site.GetPage "/skills" }}
+<section class="pro-band">
+  <div class="pro">
+    <div class="pro-section pro-split pro-split-reverse">
+      <div class="pro-split-text">
+        <h2>Skills &amp; Tools</h2>
+        <p class="pro-lead-text">Structured authoring and content strategy across the full documentation set — with hands-on AI-in-docs practice and a localization background.</p>
+        <div class="chips pro-chips-summary">
+          <span class="chip">DITA / structured authoring</span>
+          <span class="chip">Information architecture</span>
+          <span class="chip">Terminology &amp; content models</span>
+          <span class="chip">UX writing</span>
+          <span class="chip">API documentation</span>
+          <span class="chip">LLM / RAG for docs</span>
+          <span class="chip">Localization strategy</span>
+          <span class="chip">Oxygen XML</span>
+          <span class="chip">IXIASOFT DITA CCMS</span>
+        </div>
+        <p class="pro-more"><a href="{{ .RelPermalink }}">All skills &amp; tools →</a></p>
+      </div>
+      <div class="pro-split-art">{{ partial "pro/illustration" (dict "name" "skills") }}</div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{/* ---- Writing pointer (tinted band) ---- */}}
+{{ with .Site.GetPage "/writing" }}
+<section class="pro-band pro-band-tint">
+  <div class="pro">
+    <div class="pro-section pro-split">
+      <div class="pro-split-text">
+        <h2>Writing Samples</h2>
+        <p class="pro-lead-text">Ten content types — application help, setup guides, API docs, tutorials, release notes, and more — each with an approach note and, where available, a downloadable sample.</p>
+        <p class="pro-more"><a href="{{ .RelPermalink }}">Browse writing samples →</a></p>
+      </div>
+      <div class="pro-split-art">{{ partial "pro/illustration" (dict "name" "writing") }}</div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ partial "pro/footer" . }}
 {{ end }}

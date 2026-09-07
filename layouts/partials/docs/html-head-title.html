@@ -1,0 +1,22 @@
+{{- /* Tab titles.
+       Blog world (/posts/ + posts): keep the Chinese brand 華生的珈琲館.
+       - Blog section landing (/posts/): just "華生的珈琲館".
+       - A blog post: "<post title> | 華生的珈琲館".
+       Professional shell (everything else): English, suffixed with "Tianchen Zhuang".
+       - Home: just "Tianchen Zhuang".
+       - Other pro pages: "<title> | Tianchen Zhuang".
+*/ -}}
+{{- $inBlog := or (eq .Section "posts") (hasPrefix .RelPermalink "/posts") -}}
+{{- if $inBlog -}}
+  {{- if .IsSection -}}
+    華生的珈琲館
+  {{- else -}}
+    {{ partial "docs/title" . }} | 華生的珈琲館
+  {{- end -}}
+{{- else -}}
+  {{- if .IsHome -}}
+    Tianchen's Website
+  {{- else -}}
+    {{ partial "docs/title" . }} | Tianchen's Website
+  {{- end -}}
+{{- end -}}

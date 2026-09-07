@@ -1,0 +1,12 @@
+{{/* Home/section illustrations — unDraw SVGs (recolored to the site blue #5e81ac).
+     Call with (dict "name" "<slot>"). Files live in static/images/illustrations/. */}}
+{{- $map := dict
+  "hero"     "undraw_writing-online_x665.svg"
+  "projects" "undraw_ai-document-analysis_1sq9.svg"
+  "skills"   "undraw_dropdown-menu_qvci.svg"
+  "writing"  "undraw_markdown-file_io4x.svg"
+  "about"    "undraw_open-book_pet1.svg"
+-}}
+{{- with index $map .name -}}
+<img class="pro-illus" src="{{ (printf "/images/illustrations/%s" .) | relURL }}" alt="" aria-hidden="true" loading="lazy" />
+{{- end -}}

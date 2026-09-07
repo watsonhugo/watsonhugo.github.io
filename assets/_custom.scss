@@ -1,3 +1,20 @@
+// Inter (self-hosted variable font) — used by the professional shell.
+// Files live in static/fonts/, served at /fonts/.
+@font-face {
+  font-family: "InterVariable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/InterVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "InterVariable";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
 // Dark/light mode toggle support via data-theme attribute
 :root[data-theme="light"] {
   @include theme-light;
@@ -107,6 +124,18 @@ blockquote {
   }
 }
 
+// In-post inline images: cap height so tall portrait covers (book/magazine)
+// don't dominate the column; landscape images still fill the content width.
+.book-post-content.markdown-inner img {
+  max-width: 100%;
+  max-height: 32rem;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: $padding-16 auto;   // center (matters for the narrowed portraits)
+  border-radius: var(--border-radius);
+}
+
 // Show sun in dark mode, moon in light mode
 :root[data-theme="light"] .icon-sun,
 :root:not([data-theme="dark"]) .icon-sun {
@@ -124,4 +153,215 @@ blockquote {
 
 :root[data-theme="dark"] .icon-sun {
   display: inline-block;
+}
+
+
+// ============================================================
+//  Professional shell (Option 2) — home, projects, writing, about
+//  Type-forward portfolio; sans-serif system; 1024px container.
+//  Scoped so the blog (serif, sidebar) is untouched.
+// ============================================================
+
+$pro-accent: var(--color-link);       // share the blog's blue accent (auto light/dark)
+$pro-line: var(--gray-200);
+$pro-width: 1024px;                    // matches reference site container
+$pro-sans: "InterVariable", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+           "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+
+// Pro page kinds: home, section lists (projects/writing = plural type),
+// and single pages (project/writing/about = singular type).
+.book-kind-home,
+.book-type-projects, .book-type-project,
+.book-type-writing,
+.book-type-skills,
+.book-type-about {
+  .container { max-width: none; display: block; padding: 0; gap: 0; }
+  .book-page { max-width: none; padding: 0; }
+  .book-menu, .book-toc { display: none; }
+
+  // Sans-serif system font for the entire professional shell.
+  font-family: $pro-sans;
+  h1, h2, h3, h4, h5, h6 { font-family: $pro-sans; }
+}
+
+// ---- Top nav ----
+.pro-nav {
+  border-bottom: 1px solid $pro-line;
+  position: sticky; top: 0; z-index: 10;
+  background: var(--body-background);
+}
+.pro-nav-inner {
+  max-width: $pro-width; margin: 0 auto; padding: 1rem 2rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.pro-brand { font-weight: 700; font-size: 1.05rem; text-decoration: none; color: var(--body-font-color); }
+.pro-nav-right { display: flex; align-items: center; gap: 1.2rem; }
+.pro-nav-links a {
+  text-decoration: none; color: var(--body-font-color);
+  font-size: 0.9rem; margin-left: 1.3rem; opacity: 0.7;
+  &:first-child { margin-left: 0; }
+  &:hover, &.active { opacity: 1; color: $pro-accent; }
+}
+.pro-toggle {
+  background: none; border: none; cursor: pointer; padding: 0.2rem;
+  color: var(--body-font-color); line-height: 0; opacity: 0.7;
+  display: inline-flex; align-items: center;
+  &:hover { opacity: 1; }
+}
+
+// ---- Shared content wrapper ----
+.pro { max-width: $pro-width; margin: 0 auto; padding: 0 2rem; font-size: 16px; line-height: 1.65; }
+
+// ---- Home full-bleed bands (home page only) ----
+// Bands span the full content width; inner .pro stays centered at 1024px.
+.pro-hero-band, .pro-band { width: 100%; }
+.pro-band-tint {
+  background: linear-gradient(#f4f6f9 0.5%, var(--body-background) 90%);
+}
+:root[data-theme="dark"] .pro-band-tint {
+  background: linear-gradient(rgba(255,255,255,0.04) 0.5%, var(--body-background) 90%);
+}
+// Inside a band, the section no longer needs its own divider border.
+.pro-band .pro-section, .pro-hero-band .pro-hero { border-bottom: none; }
+
+// ---- Hero ----
+.pro-hero {
+  padding: 5rem 0 3.5rem; border-bottom: 1px solid $pro-line;
+  .eyebrow { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.16em; color: $pro-accent; font-weight: 700; margin: 0 0 1.1rem; }
+  h1 { font-size: 3rem; line-height: 1.12; margin: 0 0 1.4rem; font-weight: 700; letter-spacing: -0.015em; max-width: 20ch; }
+  .greeting { font-size: 1.15rem; font-weight: 700; margin: 0 0 0.6rem; color: $pro-accent; }
+  .lead { font-size: 1.05rem; line-height: 1.65; max-width: 64ch; margin: 0 0 2rem; opacity: 0.85; }
+  .sub { max-width: 62ch; opacity: 0.7; margin: 0 0 2rem; }
+}
+.pro-hero-links a {
+  text-decoration: none; color: var(--body-font-color); font-size: 0.92rem;
+  border-bottom: 2px solid $pro-accent; padding-bottom: 1px; margin-right: 1.6rem;
+  &:hover { color: $pro-accent; }
+}
+
+// ---- Sections ----
+.pro-section {
+  padding: 3.5rem 0; border-bottom: 1px solid $pro-line;
+  h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.14em; opacity: 0.55; margin: 0 0 2rem; font-weight: 700; }
+}
+// Two-column split: content + illustration (home sections)
+.pro-split { display: grid; grid-template-columns: 1fr 300px; gap: 3rem; align-items: center; }
+.pro-split-reverse { grid-template-columns: 300px 1fr;
+  .pro-split-text { order: 2; } .pro-split-art { order: 1; }
+}
+.pro-split-art { display: flex; justify-content: center; }
+.pro-illus { width: 100%; max-width: 300px; height: auto; }
+// About page: centered illustration banner above the bio
+.pro-about-art { display: flex; justify-content: center; margin: 0 0 2.5rem;
+  .pro-illus { max-width: 320px; }
+}
+// Dark mode: seat illustrations on a soft light card so their baked-in
+// white backgrounds read as intentional framed art, not a glowing slab.
+:root[data-theme="dark"] {
+  .pro-split-art .pro-illus, .pro-about-art .pro-illus {
+    background: #eef1f6; border-radius: 12px; padding: 1.25rem; box-sizing: border-box;
+  }
+}
+@media (max-width: 780px) {
+  .pro-split, .pro-split-reverse { grid-template-columns: 1fr; gap: 1.5rem;
+    .pro-split-text { order: 1; } .pro-split-art { order: 2; }
+  }
+  .pro-illus { max-width: 220px; }
+}
+.pro-lead-text { max-width: 62ch; opacity: 0.8; margin: 0 0 1rem; }
+.pro-more a { color: $pro-accent; text-decoration: none; font-weight: 600; }
+
+// ---- Project cards ----
+.pro-projects { display: flex; flex-direction: column; gap: 1.6rem; }
+.pro-card {
+  padding-bottom: 1.6rem; border-bottom: 1px solid $pro-line;
+  &:last-child { border-bottom: none; padding-bottom: 0; }
+  .kind { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: $pro-accent; font-weight: 700; }
+  h3 { font-size: 1.35rem; font-weight: 600; line-height: 1.25; margin: 0.3rem 0 0.4rem; a { color: var(--body-font-color); text-decoration: none; &:hover { color: $pro-accent; } } }
+  p { margin: 0; opacity: 0.75; max-width: 66ch; }
+}
+.pro-card-link { display: inline-block; margin-top: 0.6rem; color: $pro-accent; text-decoration: none; font-size: 0.9rem; }
+// Two-column grid on the Projects list page
+.pro-projects-full {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.8rem 2.2rem;
+  .pro-card { border-bottom: none; padding: 1.4rem; border: 1px solid $pro-line; border-radius: 6px;
+    display: flex; flex-direction: column;
+    &:last-child { border: 1px solid $pro-line; padding: 1.4rem; }
+    .pro-card-link { margin-top: auto; }
+  }
+}
+
+// ---- Skills / tools grid ----
+.pro-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.8rem 2.4rem; }
+.pro-cat h4 { font-size: 0.8rem; font-weight: 700; margin: 0 0 0.7rem; padding-bottom: 0.35rem; border-bottom: 1px solid $pro-line; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip { border: 1px solid $pro-line; border-radius: 4px; padding: 0.24rem 0.62rem; font-size: 0.82rem; opacity: 0.85; }
+// Home summary chips (below the lead line)
+.pro-chips-summary { margin: 1.2rem 0 1.6rem; }
+// Dedicated /skills page: two labelled blocks
+.pro-skills-block { padding-bottom: 2.5rem;
+  h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.14em; opacity: 0.55; margin: 0 0 1.4rem; font-weight: 700; }
+}
+
+// ---- Page heads (list pages, about) ----
+.pro-page-head { padding: 3.5rem 0 2rem; border-bottom: 1px solid $pro-line; margin-bottom: 2.5rem;
+  h1 { font-size: 2.2rem; font-weight: 700; margin: 0 0 0.5rem;
+    &::after { content: ""; display: block; width: 48px; height: 3px; margin-top: 0.7rem; border-radius: 3px; background: $pro-accent; }
+  }
+}
+.pro-intro { opacity: 0.72; max-width: 62ch; }
+
+// ---- Writing list (two-column grid) ----
+.pro-writing-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem 2.2rem; padding-bottom: 3rem; }
+.pro-writing-item { padding: 1.4rem; border: 1px solid $pro-line; border-radius: 6px; display: flex; flex-direction: column;
+  h3 { font-size: 1.18rem; font-weight: 600; margin: 0 0 0.3rem; a { color: var(--body-font-color); text-decoration: none; &:hover { color: $pro-accent; } } }
+  p { margin: 0 0 0.8rem; opacity: 0.75; }
+}
+.pro-writing-meta { display: flex; align-items: center; gap: 0.8rem; font-size: 0.85rem; margin-top: auto; a { color: $pro-accent; text-decoration: none; } }
+.pro-pill { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid $pro-line; border-radius: 100px; padding: 0.12rem 0.55rem; opacity: 0.65; }
+
+// ---- Article (single pages, about) ----
+.pro-article { padding: 2.5rem 0 2rem; max-width: 760px; }
+.pro-back { margin: 2rem 0 1rem; a { color: $pro-accent; text-decoration: none; font-size: 0.9rem; } }
+
+// Detail-page doc layout: article + "On this page" TOC sidebar
+.pro-doc { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 3rem; align-items: start;
+  .pro-article { padding-top: 1rem; }
+}
+.pro-toc { position: sticky; top: 5rem; font-size: 0.85rem; padding-top: 1.6rem;
+  .pro-toc-title { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.72rem; font-weight: 700; opacity: 0.5; margin: 0 0 0.8rem; }
+  nav > ul { list-style: none; margin: 0; padding: 0; border-left: 1px solid $pro-line; }
+  ul ul { list-style: none; margin: 0; padding-left: 0.9rem; }
+  li { margin: 0.15rem 0; }
+  a { display: block; padding: 0.2rem 0 0.2rem 0.9rem; margin-left: -1px; color: var(--body-font-color); opacity: 0.7; text-decoration: none; border-left: 2px solid transparent; line-height: 1.35;
+    &:hover { opacity: 1; color: $pro-accent; border-left-color: $pro-accent; }
+  }
+}
+@media (max-width: 900px) {
+  .pro-doc { grid-template-columns: 1fr; gap: 0; }
+  .pro-toc { display: none; }  // hide TOC on narrow screens
+}
+.pro-article .kind { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: $pro-accent; font-weight: 700; }
+.pro-article h1 { font-size: 2.1rem; font-weight: 700; line-height: 1.2; margin: 0.4rem 0 0.8rem; }
+.pro-summary { font-size: 1.1rem; line-height: 1.55; opacity: 0.8; margin: 0 0 2rem; max-width: 62ch; }
+.pro-body { line-height: 1.7;
+  h2 { font-size: 1.3rem; font-weight: 600; margin: 2.2rem 0 0.8rem; scroll-margin-top: 5rem; }
+  h3 { font-size: 1.08rem; font-weight: 600; margin: 1.6rem 0 0.6rem; scroll-margin-top: 5rem; }
+  img { max-width: 100%; height: auto; border-radius: var(--border-radius); border: 1px solid $pro-line; margin: 1.2rem 0; }
+  a { color: $pro-accent; }
+}
+
+// ---- Footer ----
+.pro-footer { border-top: 1px solid $pro-line; margin-top: 2rem; padding: 2.5rem 0 3.5rem; text-align: center; }
+.pro-footer-inner .pro-footer-links { display: flex; justify-content: center; gap: 1.4rem; margin-bottom: 1rem; flex-wrap: wrap;
+  a { color: var(--body-font-color); text-decoration: none; font-size: 0.9rem; opacity: 0.75; &:hover { opacity: 1; color: $pro-accent; } }
+}
+.pro-copyright { font-size: 0.82rem; opacity: 0.55; margin: 0; }
+
+@media (max-width: 640px) {
+  .pro, .pro-nav-inner { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .pro-hero { padding: 3rem 0 2.5rem; h1 { font-size: 2rem; } .lead { font-size: 1.12rem; } }
+  .pro-nav-links a { margin-left: 0.9rem; font-size: 0.85rem; }
+  .pro-nav-right { gap: 0.8rem; }
+  .pro-projects-full, .pro-writing-list { grid-template-columns: 1fr; }
 }

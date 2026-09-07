@@ -1,0 +1,30 @@
+{{/* Writing section list — professional shell. */}}
+{{ define "menu-container" }}{{ end }}
+{{ define "toc-container" }}{{ end }}
+{{ define "header" }}{{ end }}
+{{ define "footer" }}{{ end }}
+
+{{ define "main" }}
+{{ partial "pro/nav" . }}
+<div class="pro">
+  <header class="pro-page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}<div class="pro-intro">{{ . }}</div>{{ end }}
+  </header>
+
+  <div class="pro-writing-list">
+    {{ range sort .Pages "Weight" }}
+    <article class="pro-writing-item">
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p>{{ .Params.summary }}</p>
+      <div class="pro-writing-meta">
+        <a href="{{ .RelPermalink }}">View →</a>
+        {{ with .Params.sample }}<span class="pro-pill">PDF sample</span>{{ end }}
+      </div>
+    </article>
+    {{ end }}
+  </div>
+
+  {{ partial "pro/footer" . }}
+</div>
+{{ end }}
