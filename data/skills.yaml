@@ -1,0 +1,40 @@
+# Skills — mirrors the Notion "Skills" database (single source: career-data/cv.md taxonomy)
+# Rendered as categorized chips on the hub home page.
+- category: Languages
+  items: [English, Japanese, French]
+- category: Frameworks & Methods
+  items:
+    - Workflow design
+    - Agile practices
+    - Project coordination & stakeholder management
+    - Cross-functional collaboration
+- category: Research
+  items:
+    - Research planning
+    - SME & user interviews
+    - Surveys
+    - Digital / behavioral analysis
+- category: Content Strategy & Information Development
+  items:
+    - Information architecture
+    - User journeys
+    - Wireframing
+    - Marketing & technical content authoring
+    - UX writing
+    - Localization strategy
+    - Terminology management
+    - CCMS workflow
+    - Content usage & feedback monitoring
+- category: Visual & Media
+  items:
+    - Typography
+    - Diagramming
+    - Media production
+    - Desktop publishing
+- category: Domain Knowledge
+  items:
+    - Manufacturing automation
+    - Cloud native
+    - AI engineering
+    - Genomics
+    - Branding

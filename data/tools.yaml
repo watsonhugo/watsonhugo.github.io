@@ -1,0 +1,37 @@
+# Tools & Tech Stack — mirrors the Notion "Tools & Tech Stack" database.
+# Rendered as categorized chips on the hub home page.
+- category: Authoring & Documentation Systems
+  items:
+    - Oxygen XML Editor
+    - IXIASOFT DITA CCMS
+    - Acrolinx
+    - MkDocs
+    - Swagger
+    - MadCap Flare
+- category: Design, Diagramming & Multimedia
+  items:
+    - Adobe InDesign
+    - Adobe Acrobat
+    - Adobe Illustrator
+    - Adobe Photoshop
+    - Figma
+    - draw.io
+    - Visio
+    - Camtasia
+    - iMovie
+    - Adobe Premiere Pro
+    - Articulate Storyline
+    - Snagit
+- category: Development & Automation
+  items: [GitHub, Python, SQL, HTML, CSS]
+- category: Project & Content Management
+  items: [Jira, Excel, Microsoft Project]
+- category: Localization Tools
+  items: [Trados, MultiTerm, XTM, Rigi]
+- category: Analytics & Web Platforms
+  items:
+    - Adobe Analytics
+    - Adobe Experience Manager (AEM)
+    - Google Analytics
+- category: AI & Knowledge Automation
+  items: [Claude Code, LangChain, Cline]
