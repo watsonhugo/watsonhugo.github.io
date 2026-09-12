@@ -26,7 +26,7 @@
 
 // Fonts
 body {
-  font-family: "Athelas", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", serif;
+  font-family: "Athelas", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "PMingLiU", "MingLiU", serif;
   font-size: 18px;
 }
 
@@ -42,7 +42,7 @@ body {
 
 // Blog main title
 .book-brand {
-  font-family: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", sans-serif;
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Microsoft JhengHei", sans-serif;
   font-size: 22px;
   margin-bottom: $padding-4;
 }
@@ -68,7 +68,7 @@ article.book-post.markdown > h1 {
 
 // Blockquote body text
 blockquote {
-  font-family: -apple-system, "SF Pro Text", "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", sans-serif;
+  font-family: -apple-system, "SF Pro Text", "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Microsoft JhengHei", sans-serif;
   font-size: 16px;
 }
 
