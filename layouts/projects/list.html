@@ -13,7 +13,7 @@
   </header>
 
   <div class="pro-projects pro-projects-full">
-    {{ range sort .Pages "Weight" }}
+    {{ range sort (.Pages.ByWeight) "Date" "desc" }}
     <article class="pro-card">
       {{ with .Params.discipline }}<span class="kind">{{ . }}</span>{{ end }}
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>

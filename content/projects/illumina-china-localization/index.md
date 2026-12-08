@@ -1,6 +1,7 @@
 ---
 title: "Illumina China Localization Strategy"
 type: "projects"
+date: 2026-09-07
 weight: 30
 summary: "End-to-end localization strategy and operations redesign that transformed Illumina China's fragmented, vendor-driven translation work into a scalable, governed system delivering consistent, high-quality content for a fast-growing life sciences market."
 discipline: "Localization Strategy"

@@ -1,6 +1,7 @@
 ---
 title: "Claude Code Manager"
 type: "projects"
+date: 2026-09-07
 weight: 40
 summary: "A vibe-coded control panel that brings a sprawling AI-assisted authoring toolchain—agents, skills, MCP servers, memory, and hooks—into one local dashboard, keeping a fast-growing set of documentation-automation workflows organized, consistent, and easy to maintain across daily UA work."
 discipline: "AI Automation"

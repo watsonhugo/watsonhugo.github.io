@@ -1,6 +1,7 @@
 ---
 title: "Unified API Cross-Reference Table"
 type: "projects"
+date: 2026-09-07
 weight: 50
 summary: "AI-automated API cross-reference that consolidates endpoints scattered across SAP Digital Manufacturing systems into a single, validated, publish-ready table, linking every API directly to its specs, schemas, and try-out pages so users can locate and navigate documentation no matter where they start."
 discipline: "AI Automation · Information Development"

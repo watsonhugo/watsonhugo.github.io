@@ -1,6 +1,7 @@
 ---
 title: "Transport Production Process Designs Through SAP Cloud Transport Management"
 type: "projects"
+date: 2026-09-07
 weight: 10
 summary: "Clear, user-centered documentation that explains how to transport SAP Digital Manufacturing production processes via SAP Cloud Transport Management, turning a complex, multi-system setup into a reliable, auditable, and repeatable enterprise workflow."
 discipline: "Information Development"

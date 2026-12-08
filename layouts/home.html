@@ -26,7 +26,7 @@
   </div>
 </header>
 
-{{/* ---- Selected Projects (tinted band) — explicit curated three ---- */}}
+{{/* ---- Selected Projects (tinted band) ---- */}}
 {{ with .Site.GetPage "/projects" }}
 <section class="pro-band pro-band-tint">
   <div class="pro">
@@ -34,15 +34,19 @@
       <div class="pro-split-text">
         <h2>Selected Projects</h2>
         <div class="pro-projects">
-          {{ $slugs := slice "/projects/claude-code-manager" "/projects/unified-api-cross-reference" "/projects/illumina-china-localization" }}
+          {{ $slugs := slice "/projects/ontology-grounded-rag" "/projects/claude-code-manager" "/projects/unified-api-cross-reference" "/projects/illumina-china-localization" }}
+          {{ $selected := slice }}
           {{ range $slugs }}
           {{ with $.Site.GetPage . }}
+          {{ $selected = $selected | append . }}
+          {{ end }}
+          {{ end }}
+          {{ range sort $selected "Date" "desc" }}
           <article class="pro-card">
             {{ with .Params.discipline }}<span class="kind">{{ . }}</span>{{ end }}
             <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             <p>{{ .Params.summary | truncate 180 }}</p>
           </article>
-          {{ end }}
           {{ end }}
         </div>
         <p class="pro-more"><a href="{{ .RelPermalink }}">All projects →</a></p>

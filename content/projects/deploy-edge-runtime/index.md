@@ -1,6 +1,7 @@
 ---
 title: "Deploy Production Processes to Edge Runtime"
 type: "projects"
+date: 2026-09-07
 weight: 20
 summary: "Practical, scenario-driven documentation that guides production engineers from edge runtime installation to fully working hybrid cloud-and-edge execution in SAP Digital Manufacturing."
 discipline: "Information Development"

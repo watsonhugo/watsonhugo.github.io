@@ -1,7 +1,8 @@
 ---
 title: "Ontology-Grounded RAG for SAP Digital Manufacturing"
 type: "projects"
-weight: 60
+date: 2026-12-08
+weight: 5
 summary: "A local experiment and observability app that compares document-only answers with ontology-augmented RAG for SAP Digital Manufacturing, preserving source evidence and grading results to support investigation of answer quality and documentation improvements."
 discipline: "AI Automation"
 ---
